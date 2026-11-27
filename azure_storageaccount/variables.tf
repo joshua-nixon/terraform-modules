@@ -14,3 +14,8 @@ variable "rbac_role_assignments" {
   type    = map(list(string))
   default = {}
 }
+
+variable "account_replication_type" {
+  type = string
+  default = "LRS"
+}
