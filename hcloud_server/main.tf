@@ -1,13 +1,7 @@
-locals {
-  labels = merge({
-    "server-name" = var.name
-  }, var.labels)
-}
-
 resource "hcloud_server" "this" {
   name               = var.name
   image              = var.image
-  labels             = local.labels
+  labels             = var.labels
   server_type        = var.server_type
   location           = var.location
   user_data          = var.user_data
