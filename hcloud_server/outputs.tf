@@ -2,7 +2,7 @@ output "name" {
     value = hcloud_server.this.name
 }
 
-output "public_ipv4" {
+output "ipv4_address" {
     value = hcloud_server.this.ipv4_address
 }
 
