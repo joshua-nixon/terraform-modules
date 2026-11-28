@@ -4,7 +4,7 @@ resource "tls_private_key" "this" {
 
 resource "local_file" "ssh_private_key" {
   count           = var.private_key_path == null ? 0 : 1
-  content         = tls_private_key.this.private_key_pem
+  content         = tls_private_key.this.private_key_openssh
   filename        = var.private_key_path
   file_permission = "0600"
 }
